@@ -175,54 +175,54 @@ nav a:hover {
   }
 }
 
-/* 現代科技風首頁 */
+
+/* ===== 清新現代風首頁 ===== */
+
 .hero {
-  background: linear-gradient(
-    135deg,
-    #102B50,
-    #1769AA,
-    #2585D8
-  );
-  color: white;
+  background: #F3F7FB;
+  color: #263445;
   text-align: center;
-  padding: 70px 25px;
+  padding: 55px 25px;
   border-radius: 18px;
   margin: 25px 0;
+  border: 1px solid #E3EBF3;
 }
 
-/* 首頁英文小標題 */
 .hero-tag {
-  color: #9ED5FF;
-  font-size: 14px;
-  letter-spacing: 3px;
+  color: #5686B5;
+  font-size: 13px;
+  letter-spacing: 2px;
   font-weight: bold;
 }
 
-/* 首頁大標題 */
 .hero h1 {
-  font-size: 36px;
+  color: #263445;
+  font-size: 34px;
   margin: 20px 0;
 }
 
-/* 首頁副標題 */
 .hero h2 {
-  color: #C8E5FF;
-  font-size: 21px;
+  color: #5686B5;
+  font-size: 20px;
 }
 
-/* 首頁介紹文字 */
 .hero p {
-  line-height: 1.8;
+  color: #657487;
+  line-height: 1.9;
 }
 
-/* 認識我按鈕 */
 .hero-button {
   display: inline-block;
-  background: white;
-  color: #1769AA;
+  background: #5B91C8;
+  color: white;
   padding: 13px 28px;
   border-radius: 30px;
   text-decoration: none;
   font-weight: bold;
   margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.hero-button:hover {
+  background: #3975AD;
 }
