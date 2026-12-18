@@ -251,3 +251,41 @@ nav a {
 nav a:hover {
   color: #5B91C8;
 }
+
+
+/* ===== 清新現代風卡片 ===== */
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid #E6EDF4;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 18px 0;
+  box-shadow: 0 4px 15px rgba(40, 70, 100, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* 卡片標題 */
+.card h3 {
+  color: #355A7A;
+  margin-bottom: 12px;
+}
+
+/* 卡片文字 */
+.card p {
+  color: #657487;
+  line-height: 1.8;
+}
+
+/* 卡片連結 */
+.card a {
+  color: #4F8FCB;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 卡片滑過效果 */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(40, 70, 100, 0.12);
+}
