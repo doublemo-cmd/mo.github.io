@@ -70,6 +70,8 @@ p {
         font-size: 27px;
     }
 
+}
+
     /* 個人照片 */
 .profile {
     display: block;
@@ -155,8 +157,4 @@ nav a {
 /* 滑鼠移到連結時 */
 nav a:hover {
   color: #ffd700;
-}
-
-
-    
 }
