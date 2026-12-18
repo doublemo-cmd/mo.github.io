@@ -289,3 +289,16 @@ nav a:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 22px rgba(40, 70, 100, 0.12);
 }
+
+/* ===== 清新現代風個人照片 ===== */
+
+.profile {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #FFFFFF;
+  box-shadow: 0 5px 20px rgba(40, 70, 100, 0.15);
+  display: block;
+  margin: 20px auto;
+}
