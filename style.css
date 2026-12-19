@@ -448,3 +448,26 @@ body.dark-mode #theme-toggle {
 }
 
 
+/* 回到頂部按鈕 */
+#back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 48px;
+  height: 48px;
+  background: #5B91C8;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(40,70,100,0.2);
+  z-index: 1000;
+  transition: background 0.3s, transform 0.3s;
+}
+
+#back-to-top:hover {
+  background: #3975AD;
+  transform: translateY(-4px);
+}
+
