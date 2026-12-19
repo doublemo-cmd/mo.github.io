@@ -134,6 +134,25 @@ p {
     .interest-grid {
         grid-template-columns: 1fr;
     }
+@media (max-width: 600px) {
+  .interest-card {
+    padding: 22px 18px;
+    margin-top: 12px;
+  }
+
+  .interest-icon {
+    font-size: 36px;
+  }
+
+  .interest-card h3 {
+    font-size: 18px;
+  }
+
+  .interest-card p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
 }
 
 
