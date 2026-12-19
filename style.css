@@ -502,3 +502,9 @@ visibility: hidden;
 .delay-3 {
   transition-delay: 0.7s;
 }
+
+
+/*平滑捲動效果*/
+html {
+  scroll-behavior: smooth;
+}
