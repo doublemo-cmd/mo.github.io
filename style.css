@@ -352,3 +352,21 @@ nav a:hover {
   }
 
 }
+
+#theme-toggle {
+  background: #EAF2FA;
+  color: #42566B;
+  border: 1px solid #D5E2EF;
+  padding: 10px 16px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+#theme-toggle:hover {
+  background: #D8E8F7;
+}
+
+
+
