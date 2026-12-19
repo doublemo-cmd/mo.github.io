@@ -127,6 +127,14 @@ themeButton.addEventListener("click", function () {
     localStorage.setItem("theme", "light");
   }
 });
+
+
+// 網站載入完成後，隱藏載入畫面
+window.addEventListener("load", function () {
+  const loader = document.getElementById("page-loader");
+  loader.style.display = "none";
+});
+
 </script>
 </body>
 </html>
