@@ -25,7 +25,8 @@
   <button id="theme-toggle" type="button">🌙 深色模式</button>
 </nav>
 
-<header class="hero" id="top">
+
+<header class="hero reveal" id="top">
   <p class="hero-tag">WELCOME TO MY WEBSITE</p>
 
   <h1><span id="typing-title"></span></h1>
@@ -178,6 +179,25 @@ function typeTitle() {
 
 typeTitle();
 
+
+// 偵測區塊是否進入畫面
+const revealElements = document.querySelectorAll(".reveal");
+
+const revealObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(function (entry) {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("active");
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15
+});
+
+// 開始監測所有動畫區塊
+revealElements.forEach(function (element) {
+  revealObserver.observe(element);
+});
 
 </script>
 
