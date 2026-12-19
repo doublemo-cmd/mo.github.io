@@ -135,6 +135,17 @@ window.addEventListener("load", function () {
   loader.style.display = "none";
 });
 
+
+// 點擊按鈕，平滑回到網頁頂部
+const backToTopButton = document.getElementById("back-to-top");
+
+backToTopButton.addEventListener("click", function () {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
+
 </script>
 
 
