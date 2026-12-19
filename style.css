@@ -368,5 +368,50 @@ nav a:hover {
   background: #D8E8F7;
 }
 
+/* 深色模式 */
+body.dark-mode {
+  background: #182330;
+  color: #E5EDF5;
+}
+
+body.dark-mode nav {
+  background: #243447;
+  border-color: #35495E;
+}
+
+body.dark-mode nav a {
+  color: #D5E3F0;
+}
+
+body.dark-mode .hero {
+  background: #243447;
+  border-color: #35495E;
+  color: #E5EDF5;
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .hero p {
+  color: #E5EDF5;
+}
+
+body.dark-mode .hero h2 {
+  color: #91BDE5;
+}
+
+body.dark-mode .card {
+  background: #243447;
+  border-color: #35495E;
+}
+
+body.dark-mode .card h3,
+body.dark-mode .card p {
+  color: #E5EDF5;
+}
+
+body.dark-mode #theme-toggle {
+  background: #35495E;
+  color: #FFFFFF;
+  border-color: #526B85;
+}
 
 
