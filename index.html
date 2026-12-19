@@ -151,6 +151,15 @@ backToTopButton.addEventListener("click", function () {
   });
 });
 
+// 偵測網頁滑動位置
+window.addEventListener("scroll", function () {
+  if (window.scrollY > 300) {
+    backToTopButton.classList.add("show");
+  } else {
+    backToTopButton.classList.remove("show");
+  }
+});
+
 </script>
 
 
