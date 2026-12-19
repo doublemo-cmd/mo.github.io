@@ -28,7 +28,7 @@
 <header class="hero" id="top">
   <p class="hero-tag">WELCOME TO MY WEBSITE</p>
 
-  <h1>你好！我是網站主人</h1>
+  <h1><span id="typing-title"></span></h1>
 
   <h2>探索科技，學習 AI，創造更多可能。</h2>
 
@@ -161,6 +161,23 @@ window.addEventListener("scroll", function () {
     backToTopButton.classList.remove("show");
   }
 });
+
+
+// 首頁打字機動畫
+const typingTitle = document.getElementById("typing-title");
+const typingText = "你好！我是網站主人";
+let typingIndex = 0;
+
+function typeTitle() {
+  if (typingIndex < typingText.length) {
+    typingTitle.textContent += typingText.charAt(typingIndex);
+    typingIndex++;
+    setTimeout(typeTitle, 150);
+  }
+}
+
+typeTitle();
+
 
 </script>
 
