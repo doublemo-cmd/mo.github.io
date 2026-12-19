@@ -7,19 +7,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<script>
-const themeButton = document.getElementById("theme-toggle");
-
-themeButton.addEventListener("click", function () {
-  document.body.classList.toggle("dark-mode");
-
-  if (document.body.classList.contains("dark-mode")) {
-    themeButton.textContent = "☀️ 淺色模式";
-  } else {
-    themeButton.textContent = "🌙 深色模式";
-  }
-});
-</script>
 
 <body><div id="top">
 
@@ -28,7 +15,7 @@ themeButton.addEventListener("click", function () {
   <a href="#about">關於我</a>
   <a href="#portfolio">作品集</a>
   <a href="#contact">聯絡我</a>
-<button id="theme-toggle" type="button">🌙 深色模式</button>
+  <button id="theme-toggle" type="button">🌙 深色模式</button>
 </nav>
 
 <header class="hero" id="top">
@@ -109,5 +96,19 @@ themeButton.addEventListener("click", function () {
     <h2>我的目標</h2>
     <p>學會建立網站，並將自己的作品分享給全世界。</p>
 
+
+<script>
+const themeButton = document.getElementById("theme-toggle");
+
+themeButton.addEventListener("click", function () {
+  document.body.classList.toggle("dark-mode");
+
+  if (document.body.classList.contains("dark-mode")) {
+    themeButton.textContent = "☀️ 淺色模式";
+  } else {
+    themeButton.textContent = "🌙 深色模式";
+  }
+});
+</script>
 </body>
 </html>
