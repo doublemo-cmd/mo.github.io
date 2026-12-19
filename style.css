@@ -506,3 +506,15 @@ visibility: hidden;
   transform: translateY(0);
 }
 
+/* 興趣卡片依序浮現 */
+.delay-1 {
+  transition-delay: 0.1s;
+}
+
+.delay-2 {
+  transition-delay: 0.4s;
+}
+
+.delay-3 {
+  transition-delay: 0.7s;
+}
