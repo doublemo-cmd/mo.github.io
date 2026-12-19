@@ -463,6 +463,8 @@ body.dark-mode #theme-toggle {
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(40,70,100,0.2);
   z-index: 1000;
+opacity: 0;
+visibility: hidden;
   transition: background 0.3s, transform 0.3s;
 }
 
