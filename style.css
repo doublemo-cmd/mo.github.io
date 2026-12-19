@@ -478,3 +478,19 @@ visibility: hidden;
   opacity: 1;
   visibility: visible;
 }
+
+
+/* 打字機閃爍游標 */
+#typing-title::after {
+  content: "|";
+  color: #5B91C8;
+  animation: typing-cursor 0.7s infinite;
+}
+
+@keyframes typing-cursor {
+  50% {
+    opacity: 0;
+  }
+}
+
+
