@@ -473,3 +473,8 @@ visibility: hidden;
   transform: translateY(-4px);
 }
 
+/* 滑動後顯示回到頂部按鈕 */
+#back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
