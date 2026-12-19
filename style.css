@@ -530,9 +530,31 @@ html {
 }
 
 
+/* ===== 網站頁尾 ===== */
+.site-footer {
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 40px;
+  background: #F3F7FB;
+  border-top: 1px solid #E3EBF3;
+  border-radius: 15px;
+}
 
+.site-footer p {
+  color: #657487;
+  font-size: 14px;
+  margin: 6px 0;
+}
 
+/* 深色模式頁尾 */
+body.dark-mode .site-footer {
+  background: #243447;
+  border-color: #35495E;
+}
 
+body.dark-mode .site-footer p {
+  color: #D5E3F0;
+}
 
 
 
